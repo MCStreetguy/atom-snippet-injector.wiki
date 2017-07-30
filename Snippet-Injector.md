@@ -1,1 +1,1 @@
-![Snippet Injector  Logo](/docs/img/logo.png)
+![Snippet Injector  Logo](docs/img/logo.png)
