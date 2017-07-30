@@ -1,0 +1,1 @@
+This project is distributed under the MIT license. (c) 2017 by Maximilian Schmidt
