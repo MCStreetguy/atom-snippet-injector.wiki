@@ -1,1 +1,0 @@
-![Snippet Injector Logo](/MCStreetguy/atom-snippet-injector/blob/master/wiki/logo.png)
